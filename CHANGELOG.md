@@ -5,6 +5,7 @@
 - Requires Waffle 2.1 as a minimum version
 - Improve `cast_attachments/4` documentation
 - Accept Waffle.File struct during upload type casting
+- Add support for array fields
 
 ## v0.0.13
 
