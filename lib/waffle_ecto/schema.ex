@@ -121,6 +121,11 @@ defmodule Waffle.Ecto.Schema do
     {upload, scope}
   end
 
+  # Allow casting Waffle's File structs
+  def apply_scope(%Waffle.File{} = upload, scope, _options) do
+    {upload, scope}
+  end
+
   # Allow casting binary data structs
   def apply_scope(%{filename: filename, binary: binary} = upload, scope, _options)
       when is_binary(filename) and is_binary(binary) do
